@@ -16,6 +16,10 @@
 	<Import Project="$(MSBuildThisFileDirectory)RevitAddin.props" />
 
 	<ItemGroup>
+		<!-- The project root is above src, so SDK default globs otherwise include
+		     generated files from nested src/obj and src/bin directories. -->
+		<Compile Remove="**/obj/**/*.cs" />
+		<Compile Remove="**/bin/**/*.cs" />
 		<Reference Include="PresentationCore" />
 		<Reference Include="PresentationFramework" />
 		<Reference Include="System.Xaml" />
