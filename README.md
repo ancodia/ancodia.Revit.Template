@@ -12,7 +12,8 @@ A reusable Autodesk Revit add-in starter supporting Revit 2024–2027.
 
 Use `Debug-2024` through `Debug-2027` for local Revit debugging and the matching
 Release configurations for packaging. `build-installer.bat` builds all four
-versions and compiles the Inno Setup installer.
+versions and compiles the Inno Setup installer, using the version number from
+`ancodia.Revit.Template.versions.json`.
 
 Shared UI/Revit libraries, licensing, and telemetry are intentionally not
 included yet. They can be introduced once this solution grows to multiple

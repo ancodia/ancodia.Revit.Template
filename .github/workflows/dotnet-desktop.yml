@@ -56,8 +56,10 @@ jobs:
         Get-ChildItem -Recurse -Path './output' | Format-Table -Property FullName
 
     - name: Compile Inno Setup Script
+      shell: pwsh
       run: |
-        & "C:\Program Files (x86)\Inno Setup 6\ISCC.exe" "installer\ancodia.Revit.Template.iss"
+        $version = (Get-Content ancodia.Revit.Template.versions.json | ConvertFrom-Json).template
+        & "C:\Program Files (x86)\Inno Setup 6\ISCC.exe" "/DMyAppVersion=$version" "installer\ancodia.Revit.Template.iss"
 
     - name: Upload Compiled Installer
       uses: actions/upload-artifact@v4

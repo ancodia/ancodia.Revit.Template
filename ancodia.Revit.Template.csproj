@@ -78,6 +78,6 @@
 	</Target>
 
 	<Target Name="BuildInstaller" DependsOnTargets="BuildAllVersions">
-		<Exec Command="&quot;C:\Program Files (x86)\Inno Setup 6\ISCC.exe&quot; &quot;$(ProjectDir)installer\ancodia.Revit.Template.iss&quot;" WorkingDirectory="$(ProjectDir)" />
+		<Exec Command="&quot;C:\Program Files (x86)\Inno Setup 6\ISCC.exe&quot; /DMyAppVersion=$(_TemplateVersion) &quot;$(ProjectDir)installer\ancodia.Revit.Template.iss&quot;" WorkingDirectory="$(ProjectDir)" />
 	</Target>
 </Project>

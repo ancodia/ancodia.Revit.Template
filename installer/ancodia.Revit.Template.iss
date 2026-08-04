@@ -1,8 +1,9 @@
+; MyAppVersion is supplied via /DMyAppVersion=<version>, set by build-installer.bat
+; from the "template" value in ancodia.Revit.Template.versions.json.
 #define Repository      "..\."
 #define MyAppName       "ancodia.Revit.Template"
-#define MyAppVersion    "1.0.0"
-#define MyAppPublisher  "Your Company"
-#define MyAppURL        "https://example.com"
+#define MyAppPublisher  "ancodia"
+#define MyAppURL        "https://dregan.dev"
 
 #define RevitAppName      "ancodia.Revit.Template"
 #define RevitAddinFolder  "{commonappdata}\Autodesk\Revit\Addins"
