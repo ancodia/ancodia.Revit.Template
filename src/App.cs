@@ -1,6 +1,6 @@
 using Autodesk.Revit.UI;
 
-namespace SchedulesExcelExport
+namespace Ancodia.Revit.Template
 {
     internal class App : IExternalApplication
     {

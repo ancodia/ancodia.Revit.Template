@@ -12,22 +12,20 @@ jobs:
     strategy:
       matrix:
         configuration:
+          - 'Release-2027'
+          - 'Release-2026'
           - 'Release-2025'
           - 'Release-2024'
-          - 'Release-2023'
-          - 'Release-2022'
-          - 'Release-2021'
-          - 'Release-2020'
     env:
-      Solution_Name: SchedulesExcelExport.sln
-      Test_Project_Path: src/SchedulesExcelExport.csproj
-      
+      Solution_Name: ancodia.Revit.Template.sln
+      Test_Project_Path: ancodia.Revit.Template.csproj
+
     steps:
     - name: Checkout
       uses: actions/checkout@v4
       with:
         fetch-depth: 0
-      
+
     - name: Build DLLs
       run: dotnet build --configuration ${{ matrix.configuration }}
 
@@ -59,10 +57,10 @@ jobs:
 
     - name: Compile Inno Setup Script
       run: |
-        & "C:\Program Files (x86)\Inno Setup 6\ISCC.exe" "InnoSetup\SchedulesExcelExport.iss"
+        & "C:\Program Files (x86)\Inno Setup 6\ISCC.exe" "installer\ancodia.Revit.Template.iss"
 
     - name: Upload Compiled Installer
       uses: actions/upload-artifact@v4
       with:
-        name: SchedulesExcelExport.Revit.Addin.Installer
+        name: RevitAddinTemplate.Revit.Addin.Installer
         path: "./output/*.exe"
