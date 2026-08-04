@@ -1,11 +1,11 @@
 @echo off
 setlocal enabledelayedexpansion
 
-set PROJECT=ancodia.Revit.Template.csproj
+set PROJECT=Ancodia.Revit.Template.csproj
 set VERSIONS=2024 2025 2026 2027
 
-:: ── Read version from ancodia.Revit.Template.versions.json ───────────────────
-for /f "usebackq tokens=*" %%L in ("ancodia.Revit.Template.versions.json") do (
+:: ── Read version from Ancodia.Revit.Template.versions.json ───────────────────
+for /f "usebackq tokens=*" %%L in ("Ancodia.Revit.Template.versions.json") do (
     set "line=%%L"
     echo !line! | findstr /c:"\"template\"" >nul && (
         for /f "tokens=2 delims=:," %%V in ("!line!") do set "ver=%%~V"
@@ -14,7 +14,7 @@ for /f "usebackq tokens=*" %%L in ("ancodia.Revit.Template.versions.json") do (
 set "ver=!ver: =!"
 set "ver=!ver:"=!"
 
-echo Version read from ancodia.Revit.Template.versions.json: !ver!
+echo Version read from Ancodia.Revit.Template.versions.json: !ver!
 echo.
 
 echo Building all Revit versions...
@@ -32,11 +32,11 @@ for %%V in (%VERSIONS%) do (
 
 echo.
 echo Building installer...
-"C:\Program Files (x86)\Inno Setup 6\ISCC.exe" /DMyAppVersion=!ver! "installer\ancodia.Revit.Template.iss"
+"C:\Program Files (x86)\Inno Setup 6\ISCC.exe" /DMyAppVersion=!ver! "installer\Ancodia.Revit.Template.iss"
 if errorlevel 1 goto :error
 
 echo.
-echo SUCCESS! Installer at: output\ancodia.Revit.Template-!ver!-setup.exe
+echo SUCCESS! Installer at: output\Ancodia.Revit.Template-!ver!-setup.exe
 goto :end
 
 :error

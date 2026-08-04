@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Command">
+    <Text>Command Ancodia.Revit.Template</Text>
+    <Description>Ancodia.Revit.Template</Description>
+    <Assembly>.\Ancodia.Revit.Template\Ancodia.Revit.Template.dll</Assembly>
+    <FullClassName>Ancodia.Revit.Template.Command</FullClassName>
+    <ClientId>E7A3F1B2-C4D5-4E6F-8A9B-1C2D3E4F5A6B</ClientId>
+    <VendorId>ancodia</VendorId>
+    <VendorDescription>https://dregan.dev</VendorDescription>
+  </AddIn>
+  <AddIn Type="Application">
+    <Name>Application Ancodia.Revit.Template</Name>
+    <Assembly>.\Ancodia.Revit.Template\Ancodia.Revit.Template.dll</Assembly>
+    <FullClassName>Ancodia.Revit.Template.App</FullClassName>
+    <ClientId>F8B4C2D3-E5F6-4A7B-9C0D-2E3F4A5B6C7D</ClientId>
+    <VendorId>ancodia</VendorId>
+    <VendorDescription>https://dregan.dev</VendorDescription>
+  </AddIn>
+</RevitAddIns>

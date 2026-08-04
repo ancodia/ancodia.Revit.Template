@@ -17,8 +17,8 @@ jobs:
           - 'Release-2025'
           - 'Release-2024'
     env:
-      Solution_Name: ancodia.Revit.Template.sln
-      Test_Project_Path: ancodia.Revit.Template.csproj
+      Solution_Name: Ancodia.Revit.Template.sln
+      Test_Project_Path: Ancodia.Revit.Template.csproj
 
     steps:
     - name: Checkout
@@ -58,8 +58,8 @@ jobs:
     - name: Compile Inno Setup Script
       shell: pwsh
       run: |
-        $version = (Get-Content ancodia.Revit.Template.versions.json | ConvertFrom-Json).template
-        & "C:\Program Files (x86)\Inno Setup 6\ISCC.exe" "/DMyAppVersion=$version" "installer\ancodia.Revit.Template.iss"
+        $version = (Get-Content Ancodia.Revit.Template.versions.json | ConvertFrom-Json).template
+        & "C:\Program Files (x86)\Inno Setup 6\ISCC.exe" "/DMyAppVersion=$version" "installer\Ancodia.Revit.Template.iss"
 
     - name: Upload Compiled Installer
       uses: actions/upload-artifact@v4

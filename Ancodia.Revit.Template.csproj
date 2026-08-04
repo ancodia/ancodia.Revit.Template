@@ -2,7 +2,7 @@
 	<PropertyGroup>
 		<UseWPF>true</UseWPF>
 		<EnableDefaultEmbeddedResourceItems>true</EnableDefaultEmbeddedResourceItems>
-		<AssemblyName>ancodia.Revit.Template</AssemblyName>
+		<AssemblyName>Ancodia.Revit.Template</AssemblyName>
 		<RootNamespace>Ancodia.Revit.Template</RootNamespace>
 		<Configurations>Debug;Release;Debug-2024;Release-2024;Debug-2025;Release-2025;Debug-2026;Release-2026;Debug-2027;Release-2027</Configurations>
 		<OutputPath>$(ProjectDir)output\$(Configuration)\</OutputPath>
@@ -24,7 +24,7 @@
 		<Reference Include="PresentationFramework" />
 		<Reference Include="System.Xaml" />
 		<Reference Include="WindowsBase" />
-		<None Update="src/ancodia.Revit.Template.addin">
+		<None Update="src/Ancodia.Revit.Template.addin">
 			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
 		</None>
 	</ItemGroup>
@@ -78,6 +78,6 @@
 	</Target>
 
 	<Target Name="BuildInstaller" DependsOnTargets="BuildAllVersions">
-		<Exec Command="&quot;C:\Program Files (x86)\Inno Setup 6\ISCC.exe&quot; /DMyAppVersion=$(_TemplateVersion) &quot;$(ProjectDir)installer\ancodia.Revit.Template.iss&quot;" WorkingDirectory="$(ProjectDir)" />
+		<Exec Command="&quot;C:\Program Files (x86)\Inno Setup 6\ISCC.exe&quot; /DMyAppVersion=$(_TemplateVersion) &quot;$(ProjectDir)installer\Ancodia.Revit.Template.iss&quot;" WorkingDirectory="$(ProjectDir)" />
 	</Target>
 </Project>

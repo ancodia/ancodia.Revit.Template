@@ -1,11 +1,11 @@
 ; MyAppVersion is supplied via /DMyAppVersion=<version>, set by build-installer.bat
-; from the "template" value in ancodia.Revit.Template.versions.json.
+; from the "template" value in Ancodia.Revit.Template.versions.json.
 #define Repository      "..\."
-#define MyAppName       "ancodia.Revit.Template"
+#define MyAppName       "Ancodia.Revit.Template"
 #define MyAppPublisher  "ancodia"
 #define MyAppURL        "https://dregan.dev"
 
-#define RevitAppName      "ancodia.Revit.Template"
+#define RevitAppName      "Ancodia.Revit.Template"
 #define RevitAddinFolder  "{commonappdata}\Autodesk\Revit\Addins"
 #define Revit2027AddinDir "{commonpf64}\Autodesk\Revit\Addins\2027\"
 #define RevitFolder24     RevitAddinFolder+"\2024\"+RevitAppName
@@ -48,13 +48,13 @@ Name: revit27; Description: Addin for Autodesk Revit 2027;  Types: full
 
 [Files]
 Source: "{#Repository}\output\Release-2024\*.dll"; Excludes: "RevitAPI.dll,RevitAPIUI.dll,AdWindows.dll,UIFramework.dll"; DestDir: "{#RevitFolder24}"; Flags: ignoreversion; Components: revit24
-Source: "{#Repository}\src\ancodia.Revit.Template.addin"; DestDir: "{#RevitAddin24}"; Flags: ignoreversion; Components: revit24
+Source: "{#Repository}\src\Ancodia.Revit.Template.addin"; DestDir: "{#RevitAddin24}"; Flags: ignoreversion; Components: revit24
 
 Source: "{#Repository}\output\Release-2025\*.dll"; Excludes: "RevitAPI.dll,RevitAPIUI.dll,AdWindows.dll,UIFramework.dll"; DestDir: "{#RevitFolder25}"; Flags: ignoreversion; Components: revit25
-Source: "{#Repository}\src\ancodia.Revit.Template.addin"; DestDir: "{#RevitAddin25}"; Flags: ignoreversion; Components: revit25
+Source: "{#Repository}\src\Ancodia.Revit.Template.addin"; DestDir: "{#RevitAddin25}"; Flags: ignoreversion; Components: revit25
 
 Source: "{#Repository}\output\Release-2026\*.dll"; Excludes: "RevitAPI.dll,RevitAPIUI.dll,AdWindows.dll,UIFramework.dll"; DestDir: "{#RevitFolder26}"; Flags: ignoreversion; Components: revit26
-Source: "{#Repository}\src\ancodia.Revit.Template.addin"; DestDir: "{#RevitAddin26}"; Flags: ignoreversion; Components: revit26
+Source: "{#Repository}\src\Ancodia.Revit.Template.addin"; DestDir: "{#RevitAddin26}"; Flags: ignoreversion; Components: revit26
 
 Source: "{#Repository}\output\Release-2027\*.dll"; Excludes: "RevitAPI.dll,RevitAPIUI.dll,AdWindows.dll,UIFramework.dll"; DestDir: "{#RevitFolder27}"; Flags: ignoreversion; Components: revit27
-Source: "{#Repository}\src\ancodia.Revit.Template.addin"; DestDir: "{#RevitAddin27}"; Flags: ignoreversion; Components: revit27
+Source: "{#Repository}\src\Ancodia.Revit.Template.addin"; DestDir: "{#RevitAddin27}"; Flags: ignoreversion; Components: revit27

@@ -1,0 +1,77 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "ancodia",
+  "classifications": [ "Revit", "Add-in", "WPF" ],
+  "identity": "ancodia.RevitAddinTemplate",
+  "name": "Revit Add-in (ancodia)",
+  "shortName": "revit-addin",
+  "sourceName": "Ancodia.Revit.Template",
+  "preferNameDirectory": true,
+  "symbols": {
+    "CompanyName": {
+      "type": "parameter",
+      "datatype": "text",
+      "defaultValue": "ancodia",
+      "replaces": "ancodia",
+      "description": "Publisher name used in the Inno Setup installer and the .addin manifest's VendorId."
+    },
+    "CompanyUrl": {
+      "type": "parameter",
+      "datatype": "text",
+      "defaultValue": "https://dregan.dev",
+      "replaces": "https://dregan.dev",
+      "description": "Publisher URL used in the Inno Setup installer and the .addin manifest's VendorDescription."
+    },
+    "solutionProjectGuid": {
+      "type": "generated",
+      "generator": "guid",
+      "parameters": { "defaultFormat": "B" },
+      "replaces": "{DE87FF60-96F6-4DC9-9C20-B26EA9464311}"
+    },
+    "solutionGuid": {
+      "type": "generated",
+      "generator": "guid",
+      "parameters": { "defaultFormat": "B" },
+      "replaces": "{09F55F4C-904A-4908-9CD1-0E78EB9F225A}"
+    },
+    "addinCommandClientId": {
+      "type": "generated",
+      "generator": "guid",
+      "parameters": { "defaultFormat": "D" },
+      "replaces": "E7A3F1B2-C4D5-4E6F-8A9B-1C2D3E4F5A6B"
+    },
+    "addinApplicationClientId": {
+      "type": "generated",
+      "generator": "guid",
+      "parameters": { "defaultFormat": "D" },
+      "replaces": "F8B4C2D3-E5F6-4A7B-9C0D-2E3F4A5B6C7D"
+    },
+    "installerAppId": {
+      "type": "generated",
+      "generator": "guid",
+      "parameters": { "defaultFormat": "D" },
+      "replaces": "C1D2E3F4-A5B6-4789-CDEF-012345678901"
+    }
+  },
+  "sources": [
+    {
+      "modifiers": [
+        {
+          "exclude": [
+            ".git/**",
+            ".vs/**",
+            "**/bin/**",
+            "**/obj/**",
+            "output/**",
+            "packages/**",
+            "staging/**",
+            ".template.config/**"
+          ]
+        }
+      ]
+    }
+  ],
+  "primaryOutputs": [
+    { "path": "Ancodia.Revit.Template.sln" }
+  ]
+}
