@@ -364,3 +364,6 @@ FodyWeavers.xsd
 
 output/*
 staging/*
+
+# Claude Code
+.claude/
