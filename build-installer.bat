@@ -4,17 +4,11 @@ setlocal enabledelayedexpansion
 set PROJECT=Ancodia.Revit.Template.csproj
 set VERSIONS=2024 2025 2026 2027
 
-:: ── Read version from Ancodia.Revit.Template.versions.json ───────────────────
-for /f "usebackq tokens=*" %%L in ("Ancodia.Revit.Template.versions.json") do (
-    set "line=%%L"
-    echo !line! | findstr /c:"\"version\"" >nul && (
-        for /f "tokens=2 delims=:," %%V in ("!line!") do set "ver=%%~V"
-    )
-)
-set "ver=!ver: =!"
-set "ver=!ver:"=!"
+:: ── Read version via MSBuild's evaluated _TemplateVersion property ───────────
+:: (single source of truth: Directory.Build.targets parses the .versions.json)
+for /f "usebackq tokens=*" %%V in (`dotnet build -getProperty:_TemplateVersion %PROJECT% -nologo -v:quiet`) do set "ver=%%V"
 
-echo Version read from Ancodia.Revit.Template.versions.json: !ver!
+echo Version read from %PROJECT% (_TemplateVersion): !ver!
 echo.
 
 echo Building all Revit versions...

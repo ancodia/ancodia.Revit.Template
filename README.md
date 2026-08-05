@@ -28,7 +28,7 @@ dotnet new install .
 ```
 
 Then generate a new add-in from it (also discoverable by searching "revit-addin"
-or "Revit Add-in" in Visual Studio's Create a New Project dialog):
+or "Revit Add-in" in Visual Studio 2026's Create a New Project dialog):
 
 ```
 dotnet new revit-addin -n MyCompany.Revit.CoolAddin -o MyCompany.Revit.CoolAddin

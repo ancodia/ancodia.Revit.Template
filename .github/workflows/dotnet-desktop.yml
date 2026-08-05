@@ -38,6 +38,8 @@ jobs:
   compile_installer:
     runs-on: windows-latest
     needs: build_dlls
+    env:
+      Test_Project_Path: Ancodia.Revit.Template.csproj
     steps:
     - name: Checkout
       uses: actions/checkout@v4
@@ -58,7 +60,7 @@ jobs:
     - name: Compile Inno Setup Script
       shell: pwsh
       run: |
-        $version = (Get-Content Ancodia.Revit.Template.versions.json | ConvertFrom-Json).version
+        $version = dotnet build -getProperty:_TemplateVersion $env:Test_Project_Path -nologo -v:quiet
         & "C:\Program Files (x86)\Inno Setup 6\ISCC.exe" "/DMyAppVersion=$version" "installer\Ancodia.Revit.Template.iss"
 
     - name: Upload Compiled Installer
