@@ -58,7 +58,7 @@ jobs:
     - name: Compile Inno Setup Script
       shell: pwsh
       run: |
-        $version = (Get-Content Ancodia.Revit.Template.versions.json | ConvertFrom-Json).template
+        $version = (Get-Content Ancodia.Revit.Template.versions.json | ConvertFrom-Json).version
         & "C:\Program Files (x86)\Inno Setup 6\ISCC.exe" "/DMyAppVersion=$version" "installer\Ancodia.Revit.Template.iss"
 
     - name: Upload Compiled Installer

@@ -1,5 +1,5 @@
 ; MyAppVersion is supplied via /DMyAppVersion=<version>, set by build-installer.bat
-; from the "template" value in Ancodia.Revit.Template.versions.json.
+; from the "version" value in Ancodia.Revit.Template.versions.json.
 #define Repository      "..\."
 #define MyAppName       "Ancodia.Revit.Template"
 #define MyAppPublisher  "ancodia"

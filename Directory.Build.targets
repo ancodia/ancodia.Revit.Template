@@ -1,7 +1,7 @@
 <Project>
   <PropertyGroup Condition="Exists('$(MSBuildThisFileDirectory)Ancodia.Revit.Template.versions.json')">
     <_TemplateVersions>$([System.IO.File]::ReadAllText('$(MSBuildThisFileDirectory)Ancodia.Revit.Template.versions.json'))</_TemplateVersions>
-    <_TemplateVersionToken>$([System.Text.RegularExpressions.Regex]::Match($(_TemplateVersions), '"template"\s*:\s*"[^"]*"').Value)</_TemplateVersionToken>
+    <_TemplateVersionToken>$([System.Text.RegularExpressions.Regex]::Match($(_TemplateVersions), '"version"\s*:\s*"[^"]*"').Value)</_TemplateVersionToken>
     <_TemplateVersion>$([System.Text.RegularExpressions.Regex]::Replace($(_TemplateVersionToken), '^"[^\"]*"\s*:\s*"([^\"]*)"$', '$1'))</_TemplateVersion>
   </PropertyGroup>
 

@@ -7,7 +7,7 @@ set VERSIONS=2024 2025 2026 2027
 :: ── Read version from Ancodia.Revit.Template.versions.json ───────────────────
 for /f "usebackq tokens=*" %%L in ("Ancodia.Revit.Template.versions.json") do (
     set "line=%%L"
-    echo !line! | findstr /c:"\"template\"" >nul && (
+    echo !line! | findstr /c:"\"version\"" >nul && (
         for /f "tokens=2 delims=:," %%V in ("!line!") do set "ver=%%~V"
     )
 )

@@ -22,6 +22,13 @@
       "replaces": "https://dregan.dev",
       "description": "Publisher URL used in the Inno Setup installer and the .addin manifest's VendorDescription."
     },
+    "InitialVersion": {
+      "type": "parameter",
+      "datatype": "text",
+      "defaultValue": "0.0.0",
+      "replaces": "0.0.0",
+      "description": "Initial version written to <ProjectName>.versions.json, used to seed AssemblyVersion/FileVersion/InformationalVersion and the installer version."
+    },
     "solutionProjectGuid": {
       "type": "generated",
       "generator": "guid",

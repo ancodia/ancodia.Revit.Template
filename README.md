@@ -38,7 +38,9 @@ This renames every project file, folder, namespace, and installer reference to
 the name you pass via `-n`, and regenerates fresh GUIDs for the `.sln` project,
 the `.addin` ClientIds, and the installer's AppId. The publisher name/URL
 default to `ancodia`/`https://dregan.dev`; override them per-project with
-`--CompanyName` / `--CompanyUrl`.
+`--CompanyName` / `--CompanyUrl`. The starting version written to
+`<ProjectName>.versions.json` defaults to `0.0.0`; override it with
+`--InitialVersion`.
 
 After editing the template itself, reinstall it to pick up the changes:
 
