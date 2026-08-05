@@ -1,13 +1,16 @@
 {
-  "$schema": "http://json.schemastore.org/template",
+  "$schema": "https://json.schemastore.org/template",
   "author": "ancodia",
+  "description": "Creates a Revit add-in project with WPF support for Revit 2024-2027.",
   "classifications": [ "Revit", "Add-in", "WPF" ],
   "tags": {
     "language": "C#",
     "type": "project"
   },
   "identity": "ancodia.RevitAddinTemplate",
+  "groupIdentity": "ancodia.RevitAddinTemplate",
   "name": "Revit Add-in (ancodia)",
+  "defaultName": "MyRevitAddin",
   "shortName": "revit-addin",
   "sourceName": "Ancodia.Revit.Template",
   "preferNameDirectory": true,
@@ -75,14 +78,14 @@
             "**/obj/**",
             "output/**",
             "packages/**",
-            "staging/**",
-            ".template.config/**"
+            "staging/**"
           ]
         }
       ]
     }
   ],
   "primaryOutputs": [
+    { "path": "Ancodia.Revit.Template.csproj" },
     { "path": "Ancodia.Revit.Template.sln" }
   ]
 }

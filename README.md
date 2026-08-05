@@ -49,6 +49,18 @@ dotnet new uninstall .
 dotnet new install .
 ```
 
+### Visual Studio 2026 template
+
+Visual Studio 2026 can also use the classic project-template format. Build and install
+the VS-specific ZIP from Windows PowerShell:
+
+```powershell
+.\build-visualstudio-template.ps1
+```
+
+Restart Visual Studio and search for `Revit Add-in (ancodia)`. The script installs the
+ZIP under `Documents\Visual Studio 18\Templates\ProjectTemplates\Visual C#`.
+
 ## Creating an add-in command
 
 Replace the sample implementation in `src/Command.cs`, update the class names in
